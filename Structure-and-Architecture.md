@@ -15,7 +15,7 @@ Every E-TM-10-25 Iteration can store an ExternalIdentifierMap per DST that it in
 
 Capella allows for runtime interaction with the host application through some sort of open API.  It has a running server implementing a RESTful interface. The bridge adapter operates in a standalone fashion, but to some degree it relies on the runtime environment, or at least a running instance of the host DST. 
 
-The adapter is a self-contained desktop application written in a language best suitable for the interoperability with the host SDK (usually provided in the form of libraries with the installed instance or through a documented API). The application does not modify, nor rely on the host application’s UI, however in most cases the host application does have to be running at the time of use, with the appropriate files open. 
+The adapter is a self-contained desktop application written in Java 8. More specifically, using OpenJDK 8. The application does not modify, nor rely on the host application’s UI, however the host application does have to be running at the time of use, with the appropriate files open. 
 Conceptual mapping is established inside the MappingRules component of the adapter itself. This provides the lookup mechanism of which E-TM-10-25 concept maps to the DST concept and vice versa, as well as how their properties are exchanged. 
 
 The actual DST artifacts are only propagated to the hub only in the case of ISO 10303-242 (STEP 3D CAD) though the use of the E-TM-10-25 concept of DomainFileStore. 
@@ -29,3 +29,5 @@ The communication with the digital engineering hub and the adapter will be facil
 REST (Representational State Transfer) because it provides the simplest clean webserver-like interface that natively uses HTTP or HTTPS. This makes it straightforward to configure, including for connections through the corporate firewalls of concurrent design centres. 
 
 JSON (JavaScript Object Notation) provides the optimal compromise between expressiveness, object orientation, excellent support through OSS libraries for any programming language, self-description, reflection, flexibility, human readability. 
+
+As a fully integrated plugin to Capella, the adapter will not need any external extra libraries to facilitate interfacing to the DST. All the features will be available through the exposed plugin API, allowing to query and insert architectural elements. Integration into Capella will conform to normative plugin design specification outlined in Capella documentation [here](https://wiki.eclipse.org/Capella/Tutorials/Extensibility/CreateAddon) and the established interface described above. The new DST plugin class must extend have as dependencies org.polarsys.capella.core.model.helpers and org.polarsys.capella.core.model.handler packages and declare a so-called Feature. As such the new plugin class shall serve as the entrypoint to both the HubController and the DstController components. 
