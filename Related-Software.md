@@ -1,3 +1,11 @@
-More content coming soon...
+The Capella plugin works in combination with COMET:
+https://github.com/RHEAGROUP/COMET-IME-Community-Edition/wiki
+with the SDK:
+https://github.com/RHEAGROUP/COMET-SDK-Community-Edition/wiki
 
-> Related software with links and how its related (may be standardized. Copy paste sections to refer to each of our products
+Other plugins can be found here:
+https://github.com/RHEAGROUP/DEH-MATLAB/wiki
+https://github.com/RHEAGROUP/DEH-EASYSML/wiki
+https://github.com/RHEAGROUP/DEH-MDSYSML/wiki
+https://github.com/RHEAGROUP/DEH-ECOSIMPRO/wiki
+https://github.com/RHEAGROUP/DEH-CATIA/wiki
