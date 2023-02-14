@@ -1,11 +1,11 @@
-The Capella plugin works in combination with COMET:
+The Capella adapter works in combination with COMET:
 
 https://github.com/RHEAGROUP/COMET-IME-Community-Edition/wiki
 with the SDK:
 
 https://github.com/RHEAGROUP/COMET-SDK-Community-Edition/wiki
 
-Other plugins can be found here:
+Other adapters can be found here:
 
 https://github.com/RHEAGROUP/DEH-MATLAB/wiki
 
