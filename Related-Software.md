@@ -5,7 +5,11 @@ https://github.com/RHEAGROUP/COMET-SDK-Community-Edition/wiki
 
 Other plugins can be found here:
 https://github.com/RHEAGROUP/DEH-MATLAB/wiki
+
 https://github.com/RHEAGROUP/DEH-EASYSML/wiki
+
 https://github.com/RHEAGROUP/DEH-MDSYSML/wiki
+
 https://github.com/RHEAGROUP/DEH-ECOSIMPRO/wiki
+
 https://github.com/RHEAGROUP/DEH-CATIA/wiki
