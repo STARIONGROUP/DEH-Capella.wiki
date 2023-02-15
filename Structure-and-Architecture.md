@@ -17,6 +17,8 @@ Capella allows for runtime interaction with the host application through some so
 
 The adapter is a self-contained desktop application written in Java 8. More specifically, using OpenJDK 8. The application does not modify, nor rely on the host application’s UI, however the host application does have to be running at the time of use, with the appropriate files open. 
 Conceptual mapping is established inside the MappingRules component of the adapter itself. This provides the lookup mechanism of which E-TM-10-25 concept maps to the DST concept and vice versa, as well as how their properties are exchanged. 
+![DST Capella](https://user-images.githubusercontent.com/77613005/218992916-776a18f5-f5c9-42f3-95a3-dadd77b0bbbe.jpg)
+
 
 The actual DST artifacts are only propagated to the hub only in the case of ISO 10303-242 (STEP 3D CAD) though the use of the E-TM-10-25 concept of DomainFileStore. 
 
